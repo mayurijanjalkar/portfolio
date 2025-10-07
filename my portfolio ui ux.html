@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mayuri Janjalkar | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Inter', sans-serif;}
+    body {background:#0f0f0f; color:#fff; line-height:1.6; scroll-behavior: smooth;}
+    a {text-decoration:none; color:inherit;}
+    img {max-width:100%; display:block;}
+
+    .container {width:90%; max-width:1200px; margin:0 auto;}
+
+    /* Header */
+    header {display:flex; justify-content:space-between; align-items:center; padding:2rem 0; position:fixed; width:100%; top:0; left:0; z-index:100; background:#0f0f0f;}
+    header h1 {color:#f39c12;}
+    nav a {margin-left:2rem; font-weight:600; transition:color 0.3s;}
+    nav a:hover {color:#e67e22;}
+    .hamburger {display:none; flex-direction:column; cursor:pointer;}
+    .hamburger span {height:3px; width:25px; background:#f39c12; margin:4px 0; border-radius:2px; transition:0.3s;}
+
+    /* Hero */
+    .hero {display:flex; flex-direction:column; justify-content:center; min-height:100vh; padding-top:5rem;}
+    .hero h1 {font-size:3rem; margin-bottom:1rem; color:#f39c12;}
+    .hero p {font-size:1.2rem; max-width:600px; margin-bottom:2rem;}
+    .hero button {background:#f39c12; border:none; padding:0.8rem 2rem; font-weight:600; color:#0f0f0f; border-radius:5px; cursor:pointer; transition:0.3s;}
+    .hero button:hover {background:#e67e22;}
+
+    section {padding:5rem 0; opacity:0; transform:translateY(30px); transition:1s;}
+
+    /* About */
+    .about {display:flex; flex-wrap:wrap; align-items:flex-start; gap:2rem;}
+    .about img {border-radius:10px; width:300px;}
+    .about .text h2 {font-size:2rem; margin-bottom:1rem; color:#f39c12;}
+    .about .text p {font-size:1.1rem; line-height:1.8;}
+
+    /* Contact Info */
+    .contact-info {margin-bottom:2rem; font-size:0.95rem;}
+    .contact-info i {color:#f39c12; margin-right:0.5rem;}
+
+    /* Skills */
+    .skills {display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1rem;}
+    .skill {background:#1a1a1a; padding:0.5rem 1rem; border-radius:5px; font-size:0.9rem;}
+
+    /* Experience / Education / Projects / Certifications */
+    h3.section-title {color:#f39c12; margin-bottom:1rem; font-size:1.8rem;}
+    .card {background:#1a1a1a; padding:1rem; border-radius:10px; margin-bottom:1.5rem; transition:transform 0.3s; cursor:default;}
+    .card:hover {transform:translateY(-5px);}
+    .card h4 {margin-bottom:0.5rem; color:#f39c12;}
+    .card p, .card li {margin-bottom:0.5rem; font-size:0.95rem;}
+    .card ul {list-style:none; padding-left:0;}
+
+    /* Projects Grid */
+    .projects {display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:2rem;}
+
+    /* Contact Section */
+    .contact form {display:flex; flex-direction:column; gap:1rem; max-width:500px;}
+    .contact input, .contact textarea {padding:0.8rem; border-radius:5px; border:none; font-size:1rem;}
+    .contact button {padding:0.8rem; border:none; border-radius:5px; font-weight:600; cursor:pointer; background:#f39c12; transition:0.3s;}
+    .contact button:hover {background:#e67e22;}
+
+    footer {text-align:center; padding:2rem 0; color:#888;}
+
+    @media (max-width:768px){
+      .hero h1 {font-size:2.2rem;}
+      nav {display:none; flex-direction:column; background:#0f0f0f; position:absolute; top:60px; right:0; width:200px; padding:1rem; border-radius:0 0 0 10px;}
+      nav.active {display:flex;}
+      .hamburger {display:flex;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mayuri Janjalkar</h1>
+    <nav id="nav-links">
+      <a href="#about">Profile</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Hello, I'm Mayuri</h1>
+      <p>Creative Web Designer & Front-End Developer building modern, responsive, and visually appealing websites.</p>
+      <button onclick="window.location='#contact'">Get in Touch</button>
+      <div class="contact-info">
+        <p><i class="fas fa-phone"></i>+91 8262039631 | Nagpur, Maharashtra</p>
+        <p><i class="fas fa-envelope"></i>mayurijanjalkar27@gmail.com</p>
+        <p><i class="fab fa-linkedin"></i><a href="https://linkedin.com/in/mayuri-janjalkar-a56bbb264" target="_blank">LinkedIn</a></p>
+        <p><i class="fas fa-globe"></i><a href="https://mayuri-portfolio-showcase.lovable.app" target="_blank">Portfolio</a></p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <img src="https://via.placeholder.com/300" alt="Profile Picture">
+      <div class="text">
+        <h3 class="section-title">Profile</h3>
+        <p>Creative and detail-oriented Web Designer & Front-End Developer with hands-on experience in building responsive and visually appealing websites. Skilled in Figma, WordPress, Shopify, and Photoshop, with a strong understanding of UI/UX principles and modern web technologies. Passionate about creating intuitive user experiences and combining aesthetics with functionality. Adept at working collaboratively and delivering high-quality web solutions.</p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h3 class="section-title">Skills</h3>
+      <div class="skills">
+        <div class="skill">Figma</div>
+        <div class="skill">Adobe Photoshop</div>
+        <div class="skill">Canva</div>
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript (basic)</div>
+        <div class="skill">PHP</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">WordPress</div>
+        <div class="skill">Shopify</div>
+        <div class="skill">Power BI</div>
+        <div class="skill">MS Excel</div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <h3 class="section-title">Experience</h3>
+      <div class="card">
+        <h4>Full Stack Development Intern | Probuz Technologies Pvt. Ltd., Nagpur | Jan 2025 – Jul 2025</h4>
+        <ul>
+          <li>Designed and developed responsive website layouts using HTML, CSS, and PHP.</li>
+          <li>Collaborated with developers and project leads to implement user-friendly UI components.</li>
+          <li>Applied visual design principles to improve interface consistency and user experience.</li>
+          <li>Participated in UI testing for multiple client websites.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Power BI Intern – YouTube Data Analytics | TopDataWorks (Remote) | Aug 2025</h4>
+        <ul>
+          <li>Created data-driven dashboards with clean, modern UI design and strong visual hierarchy.</li>
+          <li>Focused on data storytelling and design clarity to enhance user comprehension.</li>
+          <li>Presented insights visually using color, typography, and layout design fundamentals.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Python Intern | Amyra Infotech, Nagpur | Jul 2024 – Dec 2024</h4>
+        <ul>
+          <li>Built a Nurse Appointment System with an intuitive interface using HTML and Python.</li>
+          <li>Ensured consistent design and usability across web pages.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h3 class="section-title">Projects</h3>
+      <div class="projects">
+        <div class="card project-card">
+          <h4>Real Estate Management System</h4>
+          <p>Developed a responsive full-stack web app for property browsing and booking. Designed clean UI layouts and improved usability.</p>
+        </div>
+        <div class="card project-card">
+          <h4>Portfolio Website</h4>
+          <p>Designed and developed a personal portfolio site using Figma and WordPress to showcase creative projects.</p>
+        </div>
+        <div class="card project-card">
+          <h4>YouTube Data Analytics Dashboard (Power BI)</h4>
+          <p>Created a modern dashboard with visual hierarchy and accessibility-focused color schemes.</p>
+        </div>
+        <div class="card project-card">
+          <h4>Sales Dashboard 2024–25</h4>
+          <p>Designed interactive data reports emphasizing clarity and decision-making insights.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <h3 class="section-title">Contact Me</h3>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+  </div>
+
+  <footer>&copy; 2025 Mayuri Janjalkar. All rights reserved.</footer>
+
+  <script>
+    // Hamburger toggle
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+
+    // Fade-in on scroll
+    const sections = document.querySelectorAll('section');
+    const options = { threshold: 0.1 };
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.style.opacity = 1;
+          entry.target.style.transform = 'translateY(0)';
+          observer.unobserve(entry.target);
+        }
+      });
+    }, options);
+    sections.forEach(section => { observer.observe(section); });
+  </script>
+
+</body>
+</html>
